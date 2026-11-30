@@ -1,0 +1,6 @@
+# Puzzle inputs and examples: the author asks not to redistribute them
+inputs/
+
+# Python
+__pycache__/
+*.pyc
