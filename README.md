@@ -8,9 +8,13 @@ My solutions to [Advent of Code](https://adventofcode.com/) in Python.
 ## Structure
 
 ```
+2024/
+2025/
 2026/
-  day01/2026_day01.ipynb
-  day02/2026_day02.ipynb
+  day01/
+    2026_day01.ipynb                 # solution
+    2026_day01_visuals.ipynb         # visualization, if available...
+    2026_day01.gif                   # ...and its output (gif or png)
   ...
 aoc_tools.py  # helpers: read input, ints(), grid()...
 new_day.py    # creates a day's notebook from the template
@@ -35,13 +39,14 @@ python new_day.py 5 --year 2023      # creates 2023/day05
 
 ### Setup
 
-Solutions only use the standard library; the notebooks need a kernel with
-`ipykernel`. Outputs are stripped on commit with
+`aoc_tools.py` only uses the standard library. Some notebooks use numpy,
+pandas, scipy, shapely, z3, matplotlib, pillow and tqdm. Outputs are stripped on commit with
 [nbstripout](https://github.com/kynan/nbstripout), so no input data ends up in
 the repo; answers go in the notebook's last markdown cell. Once per clone:
 
 ```bash
-conda create -n aoc -c conda-forge python=3.13 ipykernel nbstripout
+conda create -n aoc -c conda-forge python=3.13 ipykernel nbstripout \
+    numpy pandas scipy shapely z3-solver matplotlib pillow tqdm ipywidgets
 conda activate aoc
 nbstripout --install
 ```
@@ -50,4 +55,6 @@ nbstripout --install
 
 | Year | Days |
 | ---- | ---- |
+| 2024 | 8/25 |
+| 2025 | 11/12 |
 | 2026 | 0/12 |
